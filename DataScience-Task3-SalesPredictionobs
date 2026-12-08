@@ -1,0 +1,60 @@
+# Sales Prediction Using Python
+
+## Project Overview
+This project focuses on predicting product sales based on advertising expenditure across different marketing channels such as TV, Radio, and Newspaper.
+
+A Machine Learning Regression model is developed to understand the relationship between advertising budgets and product sales.
+
+## Objective
+To build a regression model that predicts product sales using advertising spending data from different media channels.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Google Colab
+
+## Dataset
+The project uses an Advertising dataset containing the following features:
+
+- TV: Advertising budget spent on TV.
+- Radio: Advertising budget spent on Radio.
+- Newspaper: Advertising budget spent on Newspaper.
+- Sales: Product sales (target variable).
+
+## Project Workflow
+1. Importing required Python libraries.
+2. Loading the dataset.
+3. Understanding the dataset structure.
+4. Checking missing values and descriptive statistics.
+5. Performing Exploratory Data Analysis (EDA).
+6. Visualizing relationships between advertising channels and sales.
+7. Selecting input features and target variable.
+8. Splitting the dataset into training and testing sets.
+9. Building a Linear Regression model.
+10. Predicting sales using the trained model.
+11. Evaluating model performance.
+
+## Machine Learning Algorithm
+**Linear Regression**
+
+Linear Regression is used to identify the relationship between advertising expenditure and product sales and predict sales based on advertising budgets.
+
+## Model Evaluation
+The regression model can be evaluated using:
+- Mean Absolute Error (MAE)
+- Mean Squared Error (MSE)
+- Root Mean Squared Error (RMSE)
+- R-squared (R²) Score
+
+## Results
+The model predicts product sales based on advertising expenditure across TV, Radio, and Newspaper channels. The evaluation metrics help measure the accuracy and performance of the regression model.
+
+## Conclusion
+This project demonstrates how Machine Learning regression techniques can be used to predict sales and understand the relationship between advertising expenditure and business performance.
+
+## Author
+Data Science Intern – Oasis Infobyte
